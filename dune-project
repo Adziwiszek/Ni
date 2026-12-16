@@ -11,5 +11,7 @@
 
 (package
  (name ni)
- (synopsis "Compiler for the Ńi language. UWr Compiler Construction 2026")
+ (synopsis "Compiler for the Ńi language. UWr Compiler Construction course 2026")
  (depends ocaml))
+
+(using menhir 2.1)

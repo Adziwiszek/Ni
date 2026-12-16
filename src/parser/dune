@@ -1,0 +1,6 @@
+(menhir (modules parser))
+(ocamllex (modules lexer))
+
+(library
+  (name parsing)
+  (libraries utils))

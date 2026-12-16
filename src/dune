@@ -1,4 +1,4 @@
 (executable
- (public_name ni)
- (name main)
- )
+ (public_name nic)
+ (name nic)
+ (libraries parsing))

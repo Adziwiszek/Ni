@@ -1,11 +1,14 @@
 %token <string> IDENT
+%token <string> TYPE_IDENT
 %token <int> NUM
 %token BR_OPN BR_CLS CBR_OPN CBR_CLS
 %token ARROW ASTER BAR CARET COLON COMMA EQ GE GT LE LT MINUS  NEQ PLUS
 %token SLASH SEMICOLON
-%token KW_BOOL KW_CASE KW_ELSE KW_FALSE KW_FIX KW_FST KW_FUN KW_IF KW_IN
-%token KW_INL KW_INR KW_INT KW_LET KW_OF KW_REC KW_SND KW_THEN KW_TRUE
-%token KW_TYPE KW_UNIT
+
+%token KW_ELSE KW_FALSE KW_FUN KW_METHOD KW_SETTER KW_IF KW_MATCH
+%token KW_LET KW_TRUE KW_VAR KW_WHILE KW_MODULE KW_PRIVATE KW_RETURN
+%token KW_ABSTRACT KW_EXTERN KW_GLOBAL KW_LOCAL KW_IMPORT KW_BREAK KW_CONTINUE
+%token KW_OPEN KW_TYPE
 %token EOF
 
 %start <Surface.program> program
@@ -124,6 +127,8 @@ node(data):
     }
   ;
 
+
+(*
 program:
   | defs=list(node(def)) u=node(eof) { desugar_defs defs u }
   ;
@@ -237,4 +242,5 @@ op:
   | LT    { EVar "<"  }
   | LE    { EVar "<=" }
   ;
+*)
 
